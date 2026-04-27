@@ -19,7 +19,7 @@ const projects = [
     tags: ["MERN", "MongoDB", "JWT"],
     accent: "from-violet-500 to-indigo-500",
     github: "https://github.com/venkatesh14081/study-notion",
-    demo: "https://your-study-notion.vercel.app",
+    demo: "https://study-notion-ed-tech-final.vercel.app",
   },
   {
     icon: Heart,
